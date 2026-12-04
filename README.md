@@ -17,16 +17,42 @@
 
 ## 🚀 About Me
 
-- 🔭 **Building:** `YOUR CURRENT PROJECT`
-- 🌱 **Learning:** DSA, React / Next.js
-- 💬 **Ask me about:** C++, JavaScript, React, Full-Stack
-- 🤝 **Open to:** Internships, freelance and collaborations
+> 💡 *I turn ideas into fast, clean and user-friendly web products, and sharpen my problem-solving daily on LeetCode.*
+
+```js
+const suraj = {
+  role: "Full-Stack Developer",
+  focus: ["Scalable web apps", "Clean UI", "Problem solving (DSA)"],
+  currentlyBuilding: "YOUR CURRENT PROJECT",
+  learning: ["Advanced DSA", "Next.js & System Design", "Open-source contribution"],
+  openTo: ["Internships", "Full-time roles", "Freelance", "Collaborations"],
+  motto: "Build. Break. Learn. Repeat. 🔁",
+};
+```
+
+- 🔭 Building production-ready projects with **React, Next.js and Node.js**
+- 🧠 Solving DSA problems regularly on **[LeetCode](https://leetcode.com/u/SurajRawat07/)**
+- 🌱 Learning **system design** and writing cleaner, scalable code
+- 🤝 Open to **internships, freelance work and open-source collaboration**
+- 📫 Let's talk on **[LinkedIn](https://www.linkedin.com/in/suraj-rawat-30513b340/)** or check my **[Portfolio](https://surajrawatportfoliowebsite.vercel.app/)**
 
 ## 🛠️ Tech Stack
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=cpp,js,ts,react,nextjs,nodejs,mongodb,tailwind,git,github&perline=10" alt="Tech Stack"/>
-</div>
+**💻 Languages**
+
+<img src="https://skillicons.dev/icons?i=cpp,c,js,ts,python,html,css&perline=7" alt="Languages"/>
+
+**⚛️ Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,figma&perline=7" alt="Frontend"/>
+
+**🖥️ Backend & Database**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase&perline=7" alt="Backend"/>
+
+**🧰 Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,linux&perline=7" alt="Tools"/>
 
 ## 📊 GitHub Stats
 
